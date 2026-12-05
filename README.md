@@ -1,6 +1,3 @@
-# Grand Chess
-
-A responsive Flutter chess application for Android, iOS, Windows, macOS, Linux and Flutter Web (Chrome/Edge).
 
 ## Features in this starter release
 
@@ -26,7 +23,7 @@ The bundled computer opponent is a small legal-move bot that prioritizes capture
 ## Setup in VS Code
 
 1. Extract the project folder.
-2. Open the `grand_chess` folder in VS Code.
+2. Open the `Grand_Chess_App` folder in VS Code.
 3. Open Terminal → New Terminal.
 4. Run:
 
